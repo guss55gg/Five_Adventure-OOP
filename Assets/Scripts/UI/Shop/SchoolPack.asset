@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e58773c21c62a9f45b9b53d0c24bb747, type: 3}
+  m_Name: SchoolPack
+  m_EditorClassIdentifier: 
+  goods:
+  - {fileID: 11400000, guid: 0633982066f4bff4c8d4a00e992cba8d, type: 2}

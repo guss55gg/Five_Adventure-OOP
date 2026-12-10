@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "541667174746",
+    "firebase_url": "https://fiveadventure-4cf27-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "fiveadventure-4cf27",
+    "storage_bucket": "fiveadventure-4cf27.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:541667174746:android:1758946e6ed3afe9346b63",
+        "android_client_info": {
+          "package_name": "com.TeamForLsw.FiveAdventure"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzB51-uDb9q6b8i-EiBmKBqiw3uABy8yc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

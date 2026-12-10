@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6125ccaf7f1ddc548a0fca1474369195, type: 3}
+  m_Name: Hero_Group (Cheat)
+  m_EditorClassIdentifier: 
+  heroes:
+  - {fileID: 11400000, guid: ac904f185498f924ea6a1466e9cc31ed, type: 2}
+  - {fileID: 11400000, guid: 7f05c3e389e6cf74bad91f2b36b68fa1, type: 2}
+  - {fileID: 11400000, guid: 8ab00301894f1d246b3679738da63a16, type: 2}

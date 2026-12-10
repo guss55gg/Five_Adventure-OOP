@@ -1,0 +1,16 @@
+{
+    "name": "FiveAdventure_Guild",
+    "rootNamespace": "",
+    "references": [
+        "GUID:5f8451ab19af6f34cba5262e8a5cef3d"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

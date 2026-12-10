@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e58773c21c62a9f45b9b53d0c24bb747, type: 3}
+  m_Name: InterBank
+  m_EditorClassIdentifier: 
+  goods:
+  - {fileID: 11400000, guid: a069cd5b223cbbc40b3403bc477d06d9, type: 2}
+  - {fileID: 11400000, guid: f2f984d67dd94404a8a555438d203f8d, type: 2}
+  - {fileID: 11400000, guid: 6f5f919908d19ca40818b178e3393711, type: 2}
+  - {fileID: 11400000, guid: b26e674a66753b946993678b88285976, type: 2}

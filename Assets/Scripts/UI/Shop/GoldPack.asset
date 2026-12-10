@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b875aa6af9f09da478caae5c641b91a4, type: 3}
+  m_Name: GoldPack
+  m_EditorClassIdentifier: 
+  goodsName: Pack Gold
+  priceType: 1
+  price: 100
+  Quantity: 1
+  goodsIcon: {fileID: 21300000, guid: 3c474a443452fec4886b21d80eb229da, type: 3}
+  hero: {fileID: 0}
+  heroAmount: 0
+  currencyType: 0
+  currencyAmount: 1
+  item: {fileID: 0}
+  itemAmount: 0
